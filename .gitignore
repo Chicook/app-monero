@@ -7,7 +7,6 @@ dep/
 obj/
 
 # Editors
-.vscode/
 .idea/
 
 # Python
@@ -23,3 +22,5 @@ build/
 dist/
 *.manifest
 *.spec
+config.bat
+node_modules
